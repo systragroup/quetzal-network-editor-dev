@@ -1,0 +1,1 @@
+import{am as r,a as s,an as a,j as e,g as n,m,e as c}from"./index-BJ1MjKc3.js";import{M as l}from"./MarkDownViewer-DnX7YDYw.js";import"./Markdown-BjJnyZNd.js";const k=r({__name:"Documentation",setup(i){const t=s(),o=a();return(p,u)=>e(o).model?(c(),n(l,{key:0,model:e(o).model,scenario:"","file-paths":e(t).docFiles},null,8,["model","file-paths"])):m("",!0)}});export{k as default};
